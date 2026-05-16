@@ -1,0 +1,26 @@
+<Solution>
+  <Project Path="PythonApplication1/PythonApplication1.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="fa954103-1bf9-41c7-b730-a966df659602">
+    <Build Project="false" />
+  </Project>
+  <Project Path="PythonApplication2/PythonApplication2.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="78552460-ba97-47ab-8d29-39deff651c4a">
+    <Build Project="false" />
+  </Project>
+  <Project Path="PythonApplication3/PythonApplication3.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="688bb64e-230e-47ff-8bb4-2ed58bef443d">
+    <Build Project="false" />
+  </Project>
+  <Project Path="PythonApplication4/PythonApplication4.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="6eb7f8db-1616-4254-ba06-10dcaa4c7f2a">
+    <Build Project="false" />
+  </Project>
+  <Project Path="PythonApplication5/PythonApplication5.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="02968159-28b4-4a85-9cdf-8bcb827fee62">
+    <Build Project="false" />
+  </Project>
+  <Project Path="PythonApplication6/PythonApplication6.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="8fe29168-a1d0-4e09-af88-4e631491e06f">
+    <Build Project="false" />
+  </Project>
+  <Project Path="PythonApplication7/PythonApplication7.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="d9187bb8-e81b-4a73-ab13-199c20af54be">
+    <Build Project="false" />
+  </Project>
+  <Project Path="PythonApplication8/PythonApplication8.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="d5ab036b-fa3d-4853-8fdd-ae91da1b91c7">
+    <Build Project="false" />
+  </Project>
+</Solution>

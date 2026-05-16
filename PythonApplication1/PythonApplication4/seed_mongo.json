@@ -1,0 +1,326 @@
+{
+    "authors": [
+        {
+            "name": "Лев Толстой",
+            "country": "Russia",
+            "years_life": "1828-1910"
+        },
+        {
+            "name": "Фёдор Достоевский",
+            "country": "Russia",
+            "years_life": "1821-1881"
+        },
+        {
+            "name": "Антон Чехов",
+            "country": "Russia",
+            "years_life": "1860-1904"
+        },
+        {
+            "name": "Александр Пушкин",
+            "country": "Russia",
+            "years_life": "1799-1837"
+        },
+        {
+            "name": "Николай Гоголь",
+            "country": "Russia",
+            "years_life": "1809-1852"
+        },
+        {
+            "name": "Иван Тургенев",
+            "country": "Russia",
+            "years_life": "1818-1883"
+        },
+        {
+            "name": "Михаил Булгаков",
+            "country": "Russia",
+            "years_life": "1891-1940"
+        },
+        {
+            "name": "Сергей Есенин",
+            "country": "Russia",
+            "years_life": "1895-1925"
+        }
+    ],
+    "books": [
+        {
+            "author_index": 0,
+            "title": "Роман №1",
+            "pages": 150,
+            "publisher": "Наследие",
+            "year": 1800
+        },
+        {
+            "author_index": 1,
+            "title": "Повесть №2",
+            "pages": 160,
+            "publisher": "Наследие",
+            "year": 1801
+        },
+        {
+            "author_index": 2,
+            "title": "Сборник №3",
+            "pages": 170,
+            "publisher": "Наследие",
+            "year": 1802
+        },
+        {
+            "author_index": 3,
+            "title": "Драма №4",
+            "pages": 180,
+            "publisher": "Наследие",
+            "year": 1803
+        },
+        {
+            "author_index": 4,
+            "title": "Записки №5",
+            "pages": 190,
+            "publisher": "Наследие",
+            "year": 1804
+        },
+        {
+            "author_index": 5,
+            "title": "История №6",
+            "pages": 200,
+            "publisher": "Наследие",
+            "year": 1805
+        },
+        {
+            "author_index": 6,
+            "title": "Избранное №7",
+            "pages": 210,
+            "publisher": "Наследие",
+            "year": 1806
+        },
+        {
+            "author_index": 7,
+            "title": "Лирика №8",
+            "pages": 220,
+            "publisher": "Наследие",
+            "year": 1807
+        },
+        {
+            "author_index": 0,
+            "title": "Очерк №9",
+            "pages": 230,
+            "publisher": "Наследие",
+            "year": 1808
+        },
+        {
+            "author_index": 1,
+            "title": "Фантазия №10",
+            "pages": 240,
+            "publisher": "Наследие",
+            "year": 1809
+        },
+        {
+            "author_index": 2,
+            "title": "Роман №11",
+            "pages": 250,
+            "publisher": "Наследие",
+            "year": 1810
+        },
+        {
+            "author_index": 3,
+            "title": "Повесть №12",
+            "pages": 260,
+            "publisher": "Наследие",
+            "year": 1811
+        },
+        {
+            "author_index": 4,
+            "title": "Сборник №13",
+            "pages": 270,
+            "publisher": "Наследие",
+            "year": 1812
+        },
+        {
+            "author_index": 5,
+            "title": "Драма №14",
+            "pages": 280,
+            "publisher": "Наследие",
+            "year": 1813
+        },
+        {
+            "author_index": 6,
+            "title": "Записки №15",
+            "pages": 290,
+            "publisher": "Наследие",
+            "year": 1814
+        },
+        {
+            "author_index": 7,
+            "title": "История №16",
+            "pages": 300,
+            "publisher": "Наследие",
+            "year": 1815
+        },
+        {
+            "author_index": 0,
+            "title": "Избранное №17",
+            "pages": 310,
+            "publisher": "Наследие",
+            "year": 1816
+        },
+        {
+            "author_index": 1,
+            "title": "Лирика №18",
+            "pages": 320,
+            "publisher": "Наследие",
+            "year": 1817
+        },
+        {
+            "author_index": 2,
+            "title": "Очерк №19",
+            "pages": 330,
+            "publisher": "Наследие",
+            "year": 1818
+        },
+        {
+            "author_index": 3,
+            "title": "Фантазия №20",
+            "pages": 340,
+            "publisher": "Наследие",
+            "year": 1819
+        },
+        {
+            "author_index": 4,
+            "title": "Роман №21",
+            "pages": 350,
+            "publisher": "Наследие",
+            "year": 1820
+        },
+        {
+            "author_index": 5,
+            "title": "Повесть №22",
+            "pages": 360,
+            "publisher": "Наследие",
+            "year": 1821
+        },
+        {
+            "author_index": 6,
+            "title": "Сборник №23",
+            "pages": 370,
+            "publisher": "Наследие",
+            "year": 1822
+        },
+        {
+            "author_index": 7,
+            "title": "Драма №24",
+            "pages": 380,
+            "publisher": "Наследие",
+            "year": 1823
+        },
+        {
+            "author_index": 0,
+            "title": "Записки №25",
+            "pages": 390,
+            "publisher": "Наследие",
+            "year": 1824
+        },
+        {
+            "author_index": 1,
+            "title": "История №26",
+            "pages": 400,
+            "publisher": "Наследие",
+            "year": 1825
+        },
+        {
+            "author_index": 2,
+            "title": "Избранное №27",
+            "pages": 410,
+            "publisher": "Наследие",
+            "year": 1826
+        },
+        {
+            "author_index": 3,
+            "title": "Лирика №28",
+            "pages": 420,
+            "publisher": "Наследие",
+            "year": 1827
+        },
+        {
+            "author_index": 4,
+            "title": "Очерк №29",
+            "pages": 430,
+            "publisher": "Наследие",
+            "year": 1828
+        },
+        {
+            "author_index": 5,
+            "title": "Фантазия №30",
+            "pages": 440,
+            "publisher": "Наследие",
+            "year": 1829
+        },
+        {
+            "author_index": 6,
+            "title": "Роман №31",
+            "pages": 450,
+            "publisher": "Наследие",
+            "year": 1830
+        },
+        {
+            "author_index": 7,
+            "title": "Повесть №32",
+            "pages": 460,
+            "publisher": "Наследие",
+            "year": 1831
+        },
+        {
+            "author_index": 0,
+            "title": "Сборник №33",
+            "pages": 470,
+            "publisher": "Наследие",
+            "year": 1832
+        },
+        {
+            "author_index": 1,
+            "title": "Драма №34",
+            "pages": 480,
+            "publisher": "Наследие",
+            "year": 1833
+        },
+        {
+            "author_index": 2,
+            "title": "Записки №35",
+            "pages": 490,
+            "publisher": "Наследие",
+            "year": 1834
+        },
+        {
+            "author_index": 3,
+            "title": "История №36",
+            "pages": 500,
+            "publisher": "Наследие",
+            "year": 1835
+        },
+        {
+            "author_index": 4,
+            "title": "Избранное №37",
+            "pages": 510,
+            "publisher": "Наследие",
+            "year": 1836
+        },
+        {
+            "author_index": 5,
+            "title": "Лирика №38",
+            "pages": 520,
+            "publisher": "Наследие",
+            "year": 1837
+        },
+        {
+            "author_index": 6,
+            "title": "Очерк №39",
+            "pages": 530,
+            "publisher": "Наследие",
+            "year": 1838
+        },
+        {
+            "author_index": 7,
+            "title": "Фантазия №40",
+            "pages": 540,
+            "publisher": "Наследие",
+            "year": 1839
+        }
+    ]
+}
